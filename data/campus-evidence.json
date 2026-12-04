@@ -1,0 +1,356 @@
+{
+  "sources": {
+    "iitd-map": "https://home.iitd.ac.in/for-faculty-around-campus-campus-map.php",
+    "iitd-residence": "https://home.iitd.ac.in/hall-of-residence.php",
+    "iitd-lhc": "https://international.iitd.ac.in/campus-tour/screen-2/",
+    "iitd-library": "https://library.iitd.ac.in/",
+    "iitd-rip": "https://international.iitd.ac.in/campus-tour/screen-4/",
+    "iitd-cse": "https://sc2.cse.iitd.ac.in/index.php/component/content/article?id=7",
+    "iitd-panda": "https://www.cse.iitd.ac.in/~panda/contact.htm",
+    "iitd-sen": "https://www.cse.iitd.ac.in/~rijurekha/index.html",
+    "iitd-narain": "https://www.cse.iitd.ac.in/~narain/",
+    "commons-dogra": "https://commons.wikimedia.org/wiki/File:Dogra_Hall_and_Main_Building_of_IIT_Delhi.jpg",
+    "iitd-hospital": "https://hospital.iitd.ac.in/content/contact-us",
+    "iitd-sac": "https://international.iitd.ac.in/campus-tour/screen-4/"
+  },
+  "places": {
+    "way/44408525": {
+      "name": "Main Building",
+      "category": "academic",
+      "aliases": [
+        "Main Administrative Block"
+      ],
+      "evidence": [
+        "iitd-map"
+      ],
+      "featured": true,
+      "appearance": "main",
+      "appearanceEvidence": [
+        "commons-dogra"
+      ],
+      "description": "The Main Building sits in the academic area of IIT Delhi.",
+      "featuredOrder": 2
+    },
+    "relation/19120455": {
+      "name": "Lecture Hall Complex",
+      "category": "academic",
+      "aliases": [
+        "LHC"
+      ],
+      "evidence": [
+        "iitd-map",
+        "iitd-lhc"
+      ],
+      "featured": true,
+      "appearance": "lhc",
+      "appearanceEvidence": [
+        "iitd-lhc"
+      ],
+      "description": "A teaching complex with lecture halls in the academic area.",
+      "featuredOrder": 1
+    },
+    "way/272259457": {
+      "name": "Central Library",
+      "category": "academic",
+      "aliases": [
+        "Library"
+      ],
+      "evidence": [
+        "iitd-map",
+        "iitd-library"
+      ],
+      "featured": true,
+      "description": "IIT Delhi’s main library. Its website lists visitor information and services.",
+      "featuredOrder": 3
+    },
+    "way/1097568674": {
+      "name": "Dogra Hall",
+      "category": "student",
+      "aliases": [
+        "Dogra"
+      ],
+      "featured": true,
+      "appearance": "dogra",
+      "appearanceEvidence": [
+        "commons-dogra"
+      ],
+      "featuredOrder": 5
+    },
+    "way/272261119": {
+      "name": "Bharti Building",
+      "category": "academic",
+      "aliases": [
+        "Bharti School of Telecom Technology and Management",
+        "Bharti School",
+        "Block IIA"
+      ],
+      "evidence": [
+        "iitd-cse"
+      ],
+      "featured": true,
+      "featuredOrder": 7
+    },
+    "way/649533941": {
+      "name": "School of Information Technology",
+      "category": "academic",
+      "aliases": [
+        "SIT",
+        "SIT Building",
+        "Khosla Building"
+      ],
+      "evidence": [
+        "iitd-cse",
+        "iitd-panda"
+      ]
+    },
+    "node/301037272": {
+      "name": "Main Gate",
+      "category": "gate",
+      "aliases": [
+        "IIT Delhi Main Gate",
+        "Gate"
+      ],
+      "evidence": [
+        "iitd-map"
+      ],
+      "featured": true,
+      "description": "The campus gate labeled Main Gate on IIT Delhi’s campus map.",
+      "featuredOrder": 4
+    },
+    "way/351840871": {
+      "name": "Student Activity Centre",
+      "category": "student",
+      "aliases": [
+        "SAC",
+        "Student Activity Center"
+      ],
+      "evidence": [
+        "iitd-map"
+      ],
+      "featured": true,
+      "featuredOrder": 6
+    },
+    "way/1088202869": {
+      "name": "Research and Innovation Park",
+      "category": "academic",
+      "aliases": [
+        "R&I Park",
+        "RnI Park",
+        "RIP"
+      ],
+      "evidence": [
+        "iitd-rip"
+      ]
+    },
+    "way/44408529": {
+      "name": "Nalanda Hostel",
+      "category": "hostel",
+      "evidence": [
+        "iitd-residence"
+      ]
+    },
+    "way/358870958": {
+      "name": "Udaigiri Hostel",
+      "category": "hostel",
+      "evidence": [
+        "iitd-residence"
+      ]
+    },
+    "way/358870959": {
+      "name": "Girnar Hostel",
+      "category": "hostel",
+      "evidence": [
+        "iitd-residence"
+      ]
+    },
+    "way/358870962": {
+      "name": "Karakoram Hostel",
+      "category": "hostel",
+      "evidence": [
+        "iitd-residence"
+      ]
+    },
+    "way/358870963": {
+      "name": "Nilgiri Hostel",
+      "category": "hostel",
+      "evidence": [
+        "iitd-residence"
+      ]
+    },
+    "way/351868136": {
+      "name": "Himadri Hostel",
+      "category": "hostel",
+      "evidence": [
+        "iitd-residence"
+      ]
+    },
+    "way/256266967": {
+      "name": "Satpura House",
+      "category": "hostel",
+      "aliases": [
+        "Satpura Hostel"
+      ],
+      "evidence": [
+        "iitd-residence"
+      ]
+    },
+    "way/358870961": {
+      "evidence": [
+        "iitd-residence"
+      ],
+      "featured": true
+    },
+    "way/543282135": {
+      "evidence": [
+        "iitd-residence"
+      ],
+      "featured": true
+    },
+    "way/358699046": {
+      "evidence": [
+        "iitd-residence"
+      ]
+    },
+    "way/301448255": {
+      "evidence": [
+        "iitd-residence"
+      ]
+    },
+    "relation/5275220": {
+      "evidence": [
+        "iitd-residence"
+      ],
+      "featured": true
+    },
+    "way/1527964005": {
+      "category": "hostel",
+      "aliases": [
+        "Dronagiri Hostel"
+      ],
+      "evidence": [
+        "iitd-residence"
+      ]
+    },
+    "way/1527964006": {
+      "category": "hostel",
+      "aliases": [
+        "Saptagiri Hostel"
+      ],
+      "evidence": [
+        "iitd-residence"
+      ]
+    },
+    "way/1385697211": {
+      "category": "hostel",
+      "evidence": [
+        "iitd-residence"
+      ]
+    },
+    "way/272259459": {
+      "name": "IIT Delhi Hospital",
+      "category": "health",
+      "aliases": [
+        "Hospital",
+        "IITD Hospital"
+      ],
+      "evidence": [
+        "iitd-map",
+        "iitd-hospital"
+      ]
+    },
+    "way/358768496": {
+      "name": "Swimming Pool",
+      "category": "sports",
+      "aliases": [
+        "Pool"
+      ],
+      "evidence": [
+        "iitd-sac"
+      ]
+    },
+    "way/1385723579": {
+      "name": "Open Air Theatre",
+      "category": "student",
+      "aliases": [
+        "Open Air Theater",
+        "OAT"
+      ],
+      "evidence": [
+        "iitd-sac"
+      ]
+    },
+    "relation/5251101": {
+      "name": "Kailash Hostel",
+      "category": "hostel",
+      "aliases": [
+        "Kailash"
+      ],
+      "evidence": [
+        "iitd-residence"
+      ]
+    }
+  },
+  "excludePlaces": [
+    "node/3635886968",
+    "node/3635907906",
+    "node/3636402001",
+    "node/3636354670",
+    "node/3636480795",
+    "way/351840888",
+    "way/351840823",
+    "way/351840825",
+    "way/351840828",
+    "way/351840829",
+    "node/3637466928"
+  ],
+  "people": [
+    {
+      "id": "rijurekha-sen",
+      "name": "Rijurekha Sen",
+      "department": "Computer Science and Engineering",
+      "placeId": "way/272261119",
+      "publishedOfficeRoom": "514",
+      "source": "iitd-sen"
+    },
+    {
+      "id": "rahul-narain",
+      "name": "Rahul Narain",
+      "department": "Computer Science and Engineering",
+      "placeId": "way/272261119",
+      "publishedOfficeRoom": "IIA-517",
+      "source": "iitd-narain"
+    },
+    {
+      "id": "preeti-ranjan-panda",
+      "name": "Preeti Ranjan Panda",
+      "department": "Computer Science and Engineering",
+      "placeId": "way/649533941",
+      "publishedOfficeRoom": "202",
+      "source": "iitd-panda"
+    },
+    {
+      "id": "amit-kumar",
+      "name": "Amit Kumar",
+      "department": "Computer Science and Engineering",
+      "placeId": "way/272261119",
+      "publishedOfficeRoom": "417",
+      "source": "iitd-cse"
+    },
+    {
+      "id": "ashish-chiplunkar",
+      "name": "Ashish Chiplunkar",
+      "department": "Computer Science and Engineering",
+      "placeId": "way/272261119",
+      "publishedOfficeRoom": "409",
+      "source": "iitd-cse"
+    },
+    {
+      "id": "aaditeshwar-seth",
+      "name": "Aaditeshwar Seth",
+      "department": "Computer Science and Engineering",
+      "placeId": "way/649533941",
+      "publishedOfficeRoom": "103",
+      "source": "iitd-cse"
+    }
+  ]
+}

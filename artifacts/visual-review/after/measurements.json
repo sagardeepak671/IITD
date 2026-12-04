@@ -1,0 +1,377 @@
+{
+  "chrome": "158.0.8127.37",
+  "performance": {
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)",
+    "n": 90,
+    "medianMs": 16.700000000000045,
+    "p90Ms": 16.700000000000045,
+    "calls": 407,
+    "triangles": 354876
+  },
+  "captures": [
+    {
+      "name": "A-academic-overview",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=academic-overview",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 407,
+      "triangles": 354876
+    },
+    {
+      "name": "B-main-building",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=academic-close&card=1&place=way%2F44408525",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 329,
+      "triangles": 312040
+    },
+    {
+      "name": "B-main-clean",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=academic-close&clean=1",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 187,
+      "triangles": 225117
+    },
+    {
+      "name": "C-lhc",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=lhc-close&card=1&place=relation%2F19120455",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 405,
+      "triangles": 370390
+    },
+    {
+      "name": "C-lhc-clean",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=lhc-close&clean=1",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 221,
+      "triangles": 227486
+    },
+    {
+      "name": "D-bharti",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=bharti-close&card=1&place=way%2F272261119",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 358,
+      "triangles": 321127
+    },
+    {
+      "name": "D-library",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=library-close&card=1&place=way%2F272259457",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 380,
+      "triangles": 345033
+    },
+    {
+      "name": "E-hostel-overview",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=hostel-overview",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 180,
+      "triangles": 184127
+    },
+    {
+      "name": "E-hostel-close",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=hostel-close&card=1&place=way%2F358870961",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 183,
+      "triangles": 173874
+    },
+    {
+      "name": "F-residential",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=residential-close&clean=1",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 161,
+      "triangles": 188925
+    },
+    {
+      "name": "G-athletics",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=sports-overview",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 330,
+      "triangles": 320291
+    },
+    {
+      "name": "H-campus-day",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=day-overview",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 454,
+      "triangles": 249844
+    },
+    {
+      "name": "I-academic-night",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=night-close",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 286,
+      "triangles": 286361
+    },
+    {
+      "name": "J-campus-night",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=night-overview",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 455,
+      "triangles": 257244
+    },
+    {
+      "name": "J-street-night",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=street-night&place=relation%2F19120455",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 404,
+      "triangles": 326060
+    },
+    {
+      "name": "K-campus-2d",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=campus-topdown",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 454,
+      "triangles": 249844
+    },
+    {
+      "name": "L-academic-2d",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=academic-topdown",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 115,
+      "triangles": 77192
+    },
+    {
+      "name": "M-route-3d",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=route-day&from=node%2F301037272&to=relation%2F19120455&tab=routes",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 455,
+      "triangles": 397648
+    },
+    {
+      "name": "M-route-2d",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=route-topdown&from=node%2F301037272&to=relation%2F19120455&tab=routes",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 185,
+      "triangles": 122126
+    },
+    {
+      "name": "N-street-day",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=street-level&place=relation%2F19120455",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 403,
+      "triangles": 318660
+    },
+    {
+      "name": "P-controls-day",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=academic-overview",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 407,
+      "triangles": 354876
+    },
+    {
+      "name": "P-controls-night",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=night-close",
+      "viewport": [
+        1440,
+        900
+      ],
+      "buffer": [
+        2880,
+        1800
+      ],
+      "samples": 4,
+      "calls": 286,
+      "triangles": 286361
+    },
+    {
+      "name": "O-mobile-portrait",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=academic-overview",
+      "viewport": [
+        390,
+        844
+      ],
+      "buffer": [
+        780,
+        1564
+      ],
+      "samples": 4,
+      "calls": 362,
+      "triangles": 208633
+    },
+    {
+      "name": "O-mobile-landscape",
+      "url": "http://127.0.0.1:4190/iitd-3d-campus-kit/?visual=academic-overview",
+      "viewport": [
+        844,
+        390
+      ],
+      "buffer": [
+        1688,
+        656
+      ],
+      "samples": 4,
+      "calls": 420,
+      "triangles": 375236,
+      "collapsed": true,
+      "sheetWidth": 318,
+      "sheetHeight": 88
+    }
+  ],
+  "errors": []
+}

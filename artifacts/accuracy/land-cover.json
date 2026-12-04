@@ -1,0 +1,50 @@
+{
+  "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_43RGM_20250408_0_L2A",
+  "scene": "S2C_43RGM_20250408_0_L2A",
+  "acquired": "2025-04-08T05:41:26.468000Z",
+  "retrieved": "2026-11-27",
+  "license": "https://registry.opendata.aws/sentinel-2-l2a-cogs/",
+  "attribution": "Contains modified Copernicus Sentinel data (2025)",
+  "coordinateSystem": "EPSG:32643",
+  "nativePixelsM": [
+    10,
+    10
+  ],
+  "sclNativeM": 20,
+  "sclKept": [
+    4,
+    5,
+    6
+  ],
+  "method": "Red/NIR reflectance using STAC scaling and earthsearch:boa_offset_applied; nearest-neighbour SCL mask. Single scene, no positional shift or object extraction.",
+  "assetUrls": {
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/R/GM/2025/4/S2C_43RGM_20250408_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/R/GM/2025/4/S2C_43RGM_20250408_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/R/GM/2025/4/S2C_43RGM_20250408_0_L2A/SCL.tif"
+  },
+  "sha256": {
+    "red": "855dc21db5ee1e94e3cc2abc21b4af79cb966db5926a5b729758aa8f282cf488",
+    "nir": "572ac635543a742dfabb8fc88769c2809cb8220631f17898207839df0be1aa22",
+    "scl": "c03a5629dd7163529e270788006bdab45b8f8d7f744d7ec5e3235454b6e1dd97"
+  },
+  "coverage": {
+    "campus": {
+      "pixels": 12212,
+      "usable": 12212,
+      "medianNdvi": 0.44,
+      "shareNdviAtLeast045": 0.481
+    },
+    "mappedGreen": {
+      "pixels": 345,
+      "usable": 345,
+      "medianNdvi": 0.493,
+      "shareNdviAtLeast045": 0.568
+    },
+    "mappedBuildingFootprints": {
+      "pixels": 2043,
+      "usable": 2043,
+      "medianNdvi": 0.203,
+      "shareNdviAtLeast045": 0.121
+    }
+  }
+}

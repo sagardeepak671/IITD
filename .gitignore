@@ -1,0 +1,16 @@
+.DS_Store
+
+node_modules/
+dist/
+playwright-report/
+test-results/
+coverage/
+
+__pycache__/
+*.py[cod]
+.venv/
+.terrain-venv/
+
+.env
+.env.*
+!.env.example

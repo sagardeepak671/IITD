@@ -1,0 +1,1 @@
+Optional local research materials (not runtime assets). `python3 scripts/fetch_references.py` retrieves public reference pages and one campus PDF if network permits. The contents are for inspection; do not republish them without authorization. Never use a map PDF as geospatial ground truth without verification or trace restricted imagery. Source links remain in docs/SOURCES.md.

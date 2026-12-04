@@ -1,0 +1,8 @@
+[out:json][timeout:35];(
+way["barrier"~"^(wall|fence|hedge|retaining_wall)$"](28.5393769,77.1785937,28.550356,77.2009608);
+node["barrier"="bollard"](28.5393769,77.1785937,28.550356,77.2009608);
+nwr["natural"~"^(tree|tree_row|wood|scrub|grassland)$"](28.5393769,77.1785937,28.550356,77.2009608);
+nwr["amenity"~"^(bench|waste_basket|bicycle_parking|fountain)$"](28.5393769,77.1785937,28.550356,77.2009608);
+node["highway"~"^(street_lamp|crossing|bus_stop)$"](28.5393769,77.1785937,28.550356,77.2009608);
+way["highway"="steps"](28.5393769,77.1785937,28.550356,77.2009608);
+);out meta geom;

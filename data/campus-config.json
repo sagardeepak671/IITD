@@ -1,0 +1,27 @@
+{
+  "name": "IIT Delhi, Hauz Khas",
+  "origin": {
+    "lat": 28.54487,
+    "lon": 77.18978
+  },
+  "candidateBoundary": {
+    "type": "way",
+    "id": 283148869,
+    "verified": true,
+    "source": "https://mapcarta.com/W283148869"
+  },
+  "discoveryBbox": [
+    28.535,
+    77.178,
+    28.554,
+    77.202
+  ],
+  "bboxOrder": "south, west, north, east",
+  "note": "Broad candidate fetch bounds, not verified campus limits. Validate campus polygon; crop/filter and review adjacent roads. Exclude other IITD campuses and unrelated surrounding properties.",
+  "boundaryReview": {
+    "checkedAt": "2026-11-26",
+    "name": "Indian Institute of Technology Delhi",
+    "source": "https://home.iitd.ac.in/for-faculty-around-campus-campus-map.php",
+    "note": "OSM way 283148869 is a closed university ring for IIT Delhi, Hauz Khas. Official campus labels align with mapped Main Gate, Main Building, Library, LHC and SAC. The perimeter is mapped, not surveyed."
+  }
+}

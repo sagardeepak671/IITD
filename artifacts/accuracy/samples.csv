@@ -1,0 +1,18 @@
+longitude,latitude,sourceInterpolatedM,processedM,dsmNativeNearestM,modelSpreadM,datum,confidence,selection
+77.1844564,28.5500501,233.25,233.25,234.89,1.23,EGM2008 / EPSG:3855,modeled ground,spatial grid cell center nearest in-campus node
+77.1881420,28.5485392,228.25,228.25,227.64,0.50,EGM2008 / EPSG:3855,modeled ground,spatial grid cell center nearest in-campus node
+77.1796242,28.5465967,237.84,237.84,240.39,2.23,EGM2008 / EPSG:3855,modeled ground,spatial grid cell center nearest in-campus node
+77.1844564,28.5467406,230.94,230.94,229.90,0.75,EGM2008 / EPSG:3855,modeled ground,spatial grid cell center nearest in-campus node
+77.1901895,28.5467406,233.89,233.89,235.91,0.85,EGM2008 / EPSG:3855,modeled ground,spatial grid cell center nearest in-campus node
+77.1946941,28.5462370,229.70,229.70,232.69,1.17,EGM2008 / EPSG:3855,modeled ground,spatial grid cell center nearest in-campus node
+77.1993625,28.5450139,230.11,230.11,231.49,0.95,EGM2008 / EPSG:3855,modeled ground,spatial grid cell center nearest in-campus node
+77.1797880,28.5438628,234.00,234.00,236.27,1.28,EGM2008 / EPSG:3855,modeled ground,spatial grid cell center nearest in-campus node
+77.1844564,28.5437189,231.38,231.38,235.26,0.63,EGM2008 / EPSG:3855,modeled ground,spatial grid cell center nearest in-campus node
+77.1896162,28.5432153,230.09,230.09,232.03,0.75,EGM2008 / EPSG:3855,modeled ground,spatial grid cell center nearest in-campus node
+77.1947760,28.5432153,229.57,229.57,230.57,1.83,EGM2008 / EPSG:3855,modeled ground,spatial grid cell center nearest in-campus node
+77.1999358,28.5432153,228.41,228.41,229.76,0.81,EGM2008 / EPSG:3855,modeled ground,spatial grid cell center nearest in-campus node
+77.1900257,28.5413447,231.31,231.31,233.93,1.13,EGM2008 / EPSG:3855,modeled ground,spatial grid cell center nearest in-campus node
+77.1953493,28.5407691,231.16,231.16,230.63,0.60,EGM2008 / EPSG:3855,modeled ground,spatial grid cell center nearest in-campus node
+77.1990348,28.5398338,231.35,231.35,232.56,1.55,EGM2008 / EPSG:3855,modeled ground,spatial grid cell center nearest in-campus node
+77.1933018,28.5427836,223.42,223.42,222.59,0.58,EGM2008 / EPSG:3855,modeled ground,lowest estimated in-campus node
+77.1806071,28.5479637,244.00,244.00,243.91,1.97,EGM2008 / EPSG:3855,modeled ground,highest estimated in-campus node

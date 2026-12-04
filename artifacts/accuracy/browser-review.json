@@ -1,0 +1,36 @@
+{
+  "chrome": "158.0.8127.37",
+  "device": [
+    "darwin",
+    "25.6.0",
+    "arm64",
+    "Apple M4"
+  ],
+  "runtime": {
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)",
+    "viewport": [
+      1440,
+      900
+    ],
+    "buffer": [
+      2880,
+      1800
+    ],
+    "frames": 99,
+    "p50": 16.7,
+    "p95": 16.8,
+    "max": 16.8,
+    "calls": 440,
+    "triangles": 900842
+  },
+  "errors": [],
+  "scenes": [
+    "academic-overview",
+    "academic-topdown",
+    "hostel-close",
+    "sports-overview",
+    "street-level",
+    "night-close",
+    "campus-topdown"
+  ]
+}

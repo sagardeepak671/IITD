@@ -1,0 +1,30 @@
+{
+  "name": "iitd-campus-3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "vite",
+    "preview": "vite preview",
+    "build": "npm run validate:data && npm run typecheck && vite build",
+    "typecheck": "tsc --noEmit",
+    "lint": "npm run typecheck",
+    "test": "python3 -m unittest discover -s tests && node --disable-warning=ExperimentalWarning --experimental-strip-types --test tests/*.test.ts",
+    "e2e": "playwright test",
+    "validate:data": "node --disable-warning=ExperimentalWarning --experimental-strip-types scripts/validate-release.ts",
+    "data:refresh": "python3 scripts/refresh.py"
+  },
+  "dependencies": {
+    "three": "0.168.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.1",
+    "@types/node": "22.20.7",
+    "@types/three": "0.168.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.7"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "retrievedAt": "2026-11-26T01:47:06.319550+00:00",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "query": "[out:json][timeout:90];\n(\n  way(283148869);\n  nwr[\"building\"](28.535,77.178,28.554,77.202);\n  nwr[\"building:part\"](28.535,77.178,28.554,77.202);\n  nwr[\"highway\"](28.535,77.178,28.554,77.202);\n  nwr[\"landuse\"](28.535,77.178,28.554,77.202);\n  nwr[\"leisure\"](28.535,77.178,28.554,77.202);\n  nwr[\"natural\"](28.535,77.178,28.554,77.202);\n  nwr[\"waterway\"](28.535,77.178,28.554,77.202);\n  nwr[\"water\"](28.535,77.178,28.554,77.202);\n  nwr[\"amenity\"](28.535,77.178,28.554,77.202);\n  nwr[\"shop\"](28.535,77.178,28.554,77.202);\n  nwr[\"entrance\"](28.535,77.178,28.554,77.202);\n  nwr[\"barrier\"](28.535,77.178,28.554,77.202);\n  nwr[\"tourism\"](28.535,77.178,28.554,77.202);\n  nwr[\"office\"](28.535,77.178,28.554,77.202);\n  nwr[\"man_made\"=\"tower\"](28.535,77.178,28.554,77.202);\n);\nout body geom;\n",
+  "osmTimestamp": "2026-11-26T01:45:47Z",
+  "sha256": "1bdf5751f238ceb9d6c9d7b86da256c3886eb2b22095027ca22786be0373b22f",
+  "counts": {
+    "node": 548,
+    "way": 1946,
+    "relation": 22
+  },
+  "license": "ODbL 1.0",
+  "attribution": "\u00a9 OpenStreetMap contributors",
+  "licenseUrl": "https://www.openstreetmap.org/copyright",
+  "boundaryVerified": false
+}

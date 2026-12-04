@@ -1,0 +1,17 @@
+# Landmark model cards
+
+All model sections are rendering overrides. Place anchors, route endpoints and surveyed or inferred footprint rings are kept in the campus dataset. Height confidence and raw height evidence remain available through the place details and public data. The model profiles are in `src/map/architecture.ts`. The LHC section geometry is in `src/map/landmark-volume.ts`.
+
+| Landmark and footprint | Observed character and model detail | Confidence and gaps | Actual app view |
+| --- | --- | --- | --- |
+| Main Building · way/44408525 | Strong vertical rhythm with long horizontal bands. Slim masonry bays and projecting fins. Limited roof structures | Photograph-informed rhythm. Fin depth, roof counts and entrance geometry are approximate | [Close-up](../artifacts/visual-review/after/B-main-clean.jpg) |
+| Lecture Hall Complex · relation/19120455 | Lower curved glazed terrace and taller set-back volume. Two intersecting levels preserve the hole already mapped in both sections. The facade strip at the setback has its own bays | Footprint and open ring come from map data. The terrace height and chord setback are estimates. No individual entrance survey | [Close-up](../artifacts/visual-review/after/C-lhc-clean.jpg) |
+| Bharti Building · way/272261119 | Warm stone, recessed balcony rows, slab bands and roof masses | Façade cues from brochure. Rail height, roof arrangement and entrance position still need confirmation | [Close-up](../artifacts/visual-review/after/D-bharti.jpg) |
+| Central Library · way/272259457 | Pink-brown masonry and horizontal window ribbons | Photograph-informed fenestration. Ramp, glazing groups and roof measurements require additional evidence | [Close-up](../artifacts/visual-review/after/D-library.jpg) |
+| Dogra Hall · way/1097568674 | Sloped roof profile and restrained bay spacing | Photograph-informed silhouette. Pitch and exterior dimensions are approximate | [Academic context](../artifacts/visual-review/after/A-academic-overview.jpg) |
+| Academic Complex East/West · way/1088204564 and way/1088204565 | Mapped footprint wings and an approximate research window profile | Separate measured massing and identifiable entrances are pending | [Academic context](../artifacts/visual-review/after/A-academic-overview.jpg) |
+| Aravali Hostel · way/358870961 | Hostels use narrower bays and horizontal balcony slabs | Map geometry and illustrative architectural profile. Individual wings, stairs and entrances still need evidence | [Hostel view](../artifacts/visual-review/after/E-hostel-close.jpg) |
+
+Photographs informed geometry and colour. No photograph pixels are included in the app. [IIT Delhi campus tour](https://international.iitd.ac.in/campus-tour/screen-2/) · [Dogra Hall and Main Building photo](https://commons.wikimedia.org/wiki/File:Dogra_Hall_and_Main_Building_of_IIT_Delhi.jpg) · [Bharti placement brochure](https://bhartischool.iitd.ac.in/assets/documents/placements/placement-brochure-2025-26.pdf) · [Library orientation](https://library.iitd.ac.in/pdf/LibOrientUG2025.pdf)
+
+The remaining queue includes SIT, Central Workshop, Seminar Hall, Synergy Building, SAC, other hostel wings, hospital, gates, dining and retail, and the athletics facilities. Several already have mapped or procedural geometry. Custom models and source-specific entrance geometry remain open. Seminar Hall and Synergy currently have POIs without linked building footprints.

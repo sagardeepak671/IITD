@@ -1,0 +1,123 @@
+[
+  {
+    "name": "academic",
+    "id": "way/44408525",
+    "label": "Near Main Building",
+    "key": "w",
+    "heldMs": 6000,
+    "before": {
+      "x": 263.6995505621245,
+      "y": 0.3,
+      "z": -46.09556023542028,
+      "grounded": true,
+      "speed": 0,
+      "heading": 5.961856455935475
+    },
+    "held": {
+      "x": 263.69954933102605,
+      "y": 0.3,
+      "z": -48.99500467986496,
+      "grounded": true,
+      "speed": 2.0860625227214769e-7,
+      "heading": 6.283185191287037
+    },
+    "meters": 2.8994444444449443
+  },
+  {
+    "name": "hostel",
+    "id": "way/543282135",
+    "label": "Near Kumaon Hostel",
+    "key": "w",
+    "heldMs": 6000,
+    "before": {
+      "x": -463.6634647494537,
+      "y": 0.32,
+      "z": -485.81819077421,
+      "grounded": true,
+      "speed": 0,
+      "heading": 6.31146279296354
+    },
+    "held": {
+      "x": -457.7402390934161,
+      "y": 0.32,
+      "z": -491.7619486444943,
+      "grounded": true,
+      "speed": 0,
+      "heading": 7.068583459467446
+    },
+    "meters": 8.391237083583572
+  },
+  {
+    "name": "park",
+    "id": "way/1232285506",
+    "label": "Near Rose Garden",
+    "key": "w",
+    "heldMs": 6000,
+    "before": {
+      "x": 532.3022496316091,
+      "y": 0.32,
+      "z": -33.40419402585917,
+      "grounded": true,
+      "speed": 0,
+      "heading": 6.0690379270580666
+    },
+    "held": {
+      "x": 532.3022491921481,
+      "y": 0.32,
+      "z": -37.672527359192785,
+      "grounded": true,
+      "speed": 7.425569492625073e-8,
+      "heading": 6.283185265925254
+    },
+    "meters": 4.268333333333638
+  },
+  {
+    "name": "junction",
+    "id": "node/3636402007",
+    "label": "Near Shiru Cafe, IIT Delhi",
+    "key": "w",
+    "heldMs": 6000,
+    "before": {
+      "x": 130.020721422472,
+      "y": 0.32,
+      "z": 1.3129492349774785,
+      "grounded": true,
+      "speed": 0,
+      "heading": -0.625445447853578
+    },
+    "held": {
+      "x": 130.02071938930712,
+      "y": 0.32,
+      "z": -1.1448285428002558,
+      "grounded": true,
+      "speed": 3.534989900799701e-7,
+      "heading": -1.9638873421934377e-7
+    },
+    "meters": 2.4577777777785754
+  },
+  {
+    "name": "sports",
+    "id": null,
+    "spawn": "soccer",
+    "label": "Football practice",
+    "key": "w",
+    "heldMs": 6000,
+    "before": {
+      "x": -209.40329339193764,
+      "y": 0.17,
+      "z": 8.054496546562715,
+      "grounded": true,
+      "speed": 0,
+      "heading": 0
+    },
+    "held": {
+      "x": -209.40329339193764,
+      "y": 0.17,
+      "z": -2.5082812312151055,
+      "grounded": true,
+      "speed": 1.7999999999999883,
+      "heading": 0
+    },
+    "meters": 10.562777777777821
+  }
+]

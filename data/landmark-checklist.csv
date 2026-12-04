@@ -1,0 +1,21 @@
+name,aliases,category,priority,status
+Main Building,Admin block,academic,P0,unresolved
+Lecture Hall Complex,LHC,academic,P0,unresolved
+Central Library,Library,academic,P0,unresolved
+Dogra Hall,Dogra,auditorium,P0,unresolved
+Bharti Building,Bharti,academic,P0,unresolved
+School of Information Technology,SIT,academic,P0,unresolved
+Main Gate,Gate,gate,P0,unresolved
+Student Activity Centre,SAC,student,P0,unresolved
+Open Air Theatre,OAT,auditorium,P0,unresolved
+Hospital,IITD Hospital,health,P0,unresolved
+Hostels,Resolve current official individual names,hostel,P0,unresolved
+Research and Innovation Park,R&I Park,academic,P1,unresolved
+Sports grounds,Resolve individual facilities,sports,P1,unresolved
+Swimming pool,Pool,sports,P1,unresolved
+Shopping complex,Resolve current official name,shopping,P1,unresolved
+Canteens,Resolve actual names and locations,food,P1,unresolved
+Photocopy shops,Printing,service,P1,unresolved
+Cycle repair,Cycle shop,service,P1,unresolved
+ATMs,Banks,service,P1,unresolved
+Public toilets and drinking water,Verify public access,service,P1,unresolved
